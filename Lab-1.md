@@ -7,10 +7,15 @@ Input:
 Input was in the form of a tab separated file with four integer columns representing, from left to right, UserId, MovieId, Rating, and Timestamp.
 
 210	40	3	891035994
+
 224	29	3	888104457
+
 303	785	3	879485318
+
 122	387	5	879270459
+
 194	274	2	879539794
+
 Sample Input
 
 Output:
