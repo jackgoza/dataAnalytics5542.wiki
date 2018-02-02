@@ -24,3 +24,6 @@ https://github.com/spexican924/dataAnalytics5542/tree/master/ICP3/kMeans/src/mai
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP3/Linear/Documentation/50%20itration.PNG)
 
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP3/Linear/Documentation/analysis.PNG)
+
+Code:
+https://github.com/spexican924/dataAnalytics5542/tree/master/ICP3/Linear/src/main/scala
