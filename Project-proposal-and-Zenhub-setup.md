@@ -5,28 +5,51 @@ https://github.com/spexican924/dataAnalytics5542/tree/master/ProjectProposal
 **Proposal in Verbatim**
 
 Project Title: Deep learning based basketball video analysis for intelligent arena application
+
 Team#3: Threem Team
+
 Members: 3-1: Ather Zeshan, Goza John C
+
        3-2: Hongkun Jin, Mouqing Jin
+
 Project Goal and Objectives
+
 1, Motivation
+
 As the great improvement of multimedia communication and artificial intelligence, the application on the smartphone becomes more and more interesting. People want to get any exciting moments with their cameras or smartphones. But most applications are used for taking charming scenery or selfie. For many sports fans, they also want to get highlight moment when they are playing with team members. The "Intelligent Arena" will be a new type of application.
+
 2, Significance/Uniqueness
+
 The application on the smartphones is easy to find and use.  People can record their sports moment anywhere and anytime, also people don't need extra spend. The technologies of deep learning can generate many new functions. The highlight detection can analysis the video to catch the highlight by itself. People can easier and faster share their highlight moment with their friends or social network.
+
 3, Objectives
+
 In order to get highlight video, the system has to automatically select highlight video clips in real-time living camera. The most important work is how to recognize the highlight moment and save it.  To sum up, this paper has the follows four points:
+
 1, how to find and match the broadcast in the playground.
+
 2, recognizing and saving the shoot and scoring moment in living camera.
+
 3, decreasing the influences of the background the lighting
+
 4, save those scoring moment into highlight video.
+
 Most of those works need to train a deep convolutional neural network.
+
 4, System Features
+
 From the paper we reference, the system will have 4 features to Implement the real-time match broadcast. The system can detect the basketball matches, then produce highlight videos and transfer scoring clips timely.
+
 1)The pyramid histogram features, which can choose the best record video of match and decrease the influence of the background, complex lighting and different player motions.
+
 2)The aggregate channel features, which can detect the backboard and basketball hoop as the central spot area.
+
 3)The basketball energy image, which will accurately record the basketball track in the central spot area the system build.
+
 4)Convolutional Neural Network, which can detect the basketball shoot and scoring moment in real-time.
+
 Related Work
+
 1 In the field of audio-based methods
 [1] Baillie M, Jose JM (2003) Audio-based event detection for sports video. In: CIVR, pp 300–309 
 URL:https://pdfs.semanticscholar.org/bb30/8c656104a833e8edc88219953211277a2a7a.pdf
