@@ -8,9 +8,7 @@ Project Title: Deep learning based basketball video analysis for intelligent are
 
 Team#3: Threem Team
 
-Members: 3-1: Ather Zeshan, Goza John C
-
-       3-2: Hongkun Jin, Mouqing Jin
+Members: 3-1: Ather Zeshan, Goza John C, 3-2: Hongkun Jin, Mouqing Jin
 
 Project Goal and Objectives
 
@@ -80,3 +78,21 @@ URL: https://link.springer.com/chapter/10.1007/978-3-319-51811-4_49
 https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Project%20Proposal%201.0.docx
 
 Also required for this milestone was the proper setup and documentation of our zenhub integration. 
+
+For this project we have begun to create and fill out our epics, which include the spark backend, the tensorflow backend, and our api construction.
+
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-13-02.png?raw=true)
+
+![]
+(https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-15-17.png?raw=true)
+
+We have defined milestones so that as we make progress a burndown chart can be made
+
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-14-31.png?raw=true)
+
+![]
+(https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-15-29.png?raw=true)
+
+Issues and stories have been assigned into epics so that progress on stories accurately tracks into the corresponding epic
+![]
+(https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-14-50.png?raw=true)
