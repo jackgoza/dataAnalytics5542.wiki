@@ -83,16 +83,13 @@ For this project we have begun to create and fill out our epics, which include t
 
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-13-02.png?raw=true)
 
-![]
-(https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-15-17.png?raw=true)
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-15-17.png?raw=true)
 
 We have defined milestones so that as we make progress a burndown chart can be made
 
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-14-31.png?raw=true)
 
-![]
-(https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-15-29.png?raw=true)
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-15-29.png?raw=true)
 
 Issues and stories have been assigned into epics so that progress on stories accurately tracks into the corresponding epic
-![]
-(https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-14-50.png?raw=true)
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ProjectProposal/documentation/Screenshot%20from%202018-02-03%2017-14-50.png?raw=true)
