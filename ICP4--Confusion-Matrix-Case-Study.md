@@ -2,6 +2,8 @@
 
 We define the predicted matrix. Our Confusion matrix function will Create the confusion matrix which is the count the true positive and false positive value, True negative, false negative values
 
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP4/documentation/Screenshot%20from%202018-02-08%2020-53-13.png)
+
 our output looks like
 
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP4/documentation/Screenshot%20from%202018-02-08%2020-54-02.png)
