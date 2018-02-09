@@ -1,6 +1,6 @@
 **We have a test dataset of 10 records with expected outcomes and a set of predictions. Calculate the Confusion Matrix for the below data(using code)**
 
-We define the predicted matrix and then pass it to the confusion matrix function. Our Confusion matrix function will Create the confusion matrix and then count the true positive and false positive value. 
+We define the predicted matrix. Our Confusion matrix function will Create the confusion matrix which is the count the true positive and false positive value, True negative, false negative
 our output looks like
 
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP4/documentation/Screenshot%20from%202018-02-08%2020-54-02.png)
