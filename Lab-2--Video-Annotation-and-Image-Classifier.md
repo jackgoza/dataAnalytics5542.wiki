@@ -14,7 +14,7 @@ Steps & Output:
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/frames.PNG)
 **Secondly**, we detect the key images from the frames using open img library
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/main%20frame.PNG)
-Thirdly, we apply annotation on the keyframes
+**Thirdly**, we apply annotation on the keyframes
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/annotation.PNG)
 
 **Configurations:**
@@ -59,7 +59,7 @@ The parameters we used for our decision tree model are
 
 **Confusion Matrix:**
  
-https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/decisionTree.png
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/decisionTree.png)
 For decision tree model our test error is zero
 
 Code Link:
