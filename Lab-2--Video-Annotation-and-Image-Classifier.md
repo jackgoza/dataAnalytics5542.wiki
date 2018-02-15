@@ -51,7 +51,7 @@ The parameters for my model are
  
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/randomforest1.png) 
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/raondomforest2.png)
-https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/lastrandomforest.png
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab2/documentation/lastrandomforest.png)
 
 **Decision Tree:**
 The parameters we used for our decision tree model are 
