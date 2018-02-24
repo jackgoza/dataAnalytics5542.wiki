@@ -8,13 +8,16 @@ Extracted feature look like
 I extracted the features from the images that I want to compare.I copied my video extracted feature file feature.txt to my image classification output folder.
 Then I ran my three models on the test images in which we compare the features. Accuracy of each model is calculated with the help of confusion matrix
 
-Decision Tree Accuracy is 100 percent 
+**Decision Tree** Accuracy is 100 percent 
+
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP6/Documentation/Decision%20Tree%20C.PNG)
 
-Naive Bayes
+**Naive Bayes**
+
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP6/Documentation/Baive%20Biase.PNG)
 
-Random Forest 
+**Random Forest **
+
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP6/Documentation/Random%20Forest.PNG)
 
 Feature Extraction code link:
