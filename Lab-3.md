@@ -15,17 +15,17 @@ I generated the extracted feature file for all my test images using SIFT and sto
 Then I trained my models (Random forest, Naive Bayes, Decision Tree) for the classification of the test images with train feature txt file
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP6/Documentation/all%20models.PNG)
  
-Fuzzy Classification:
+**Fuzzy Classification:**
 Then I test each model by giving the test feature txt file and calculate the accuracy with the help of confusion matrix
 
 
-Decision Tree:
+**Decision Tree:**
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP6/Documentation/Decision%20Tree%20C.PNG)
 We tested our ball image feature.txt using Decision Tree. My fuzzy image classification calculates the distance from every three classes features set. And suggest the match with the class 0. With the help of confusion matrix, we calculate the accuracy of the model which is 100%. 
-Naive Bayes
+**Naive Bayes**
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP6/Documentation/Baive%20Biase.PNG)
 We tested our classifier with the test feature txt file of the basketball. It calculates the value for all the three classes and suggests the match with the first one. We calculated the accuracy of the model from confusion matrix and it is 100%
-Random Forest:
+**Random Forest:**
 We again test our model with player txt feature file and it again calculates the value of all three classes and suggests the first one which is not correct. The accuracy is zero because our data set is too small.
 https://github.com/spexican924/dataAnalytics5542/blob/master/ICP6/Documentation/Random%20Forest.PNG
 
