@@ -29,6 +29,8 @@ We tested our classifier with the test feature txt file of the basketball. It ca
 We again test our model with player txt feature file and it again calculates the value of all three classes and suggests the first one which is not correct. The accuracy is zero because our data set is too small.
 https://github.com/spexican924/dataAnalytics5542/blob/master/ICP6/Documentation/Random%20Forest.PNG
 
+Code Link: https://github.com/spexican924/dataAnalytics5542/tree/master/ICP6
+
 **Android Application using Spark API/Clarifai API**
 **Write an Android application  **
 **1.Image classification/object detection using Clarifei API https://www.clarifai.com/api**
