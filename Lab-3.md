@@ -54,6 +54,8 @@ Image prediction
 **Andriod App Files**
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/app.PNG)
 
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/spark%20api.PNG)
+
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/andriod%20app%20files.PNG)
 
 
