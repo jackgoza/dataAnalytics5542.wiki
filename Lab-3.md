@@ -51,6 +51,8 @@ When need to select photo to make prediction about
 Image prediction 
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%208.17.03%20PM.png)
 
+We used the basketball images that we extracted from video for our project we used spark APIs to classify the images on android virtual environment
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/Fizzy%20Classification%20data.PNG)
 **Andriod App Files**
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/app.PNG)
 
