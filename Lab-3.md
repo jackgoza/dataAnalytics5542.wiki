@@ -50,7 +50,11 @@ When need to select photo to make prediction about
 
 Image prediction 
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%208.17.03%20PM.png)
-Action code
- ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/code%201.PNG)
+
+**Andriod App Files**
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/app.PNG)
+
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab3/documentation/andriod%20app%20files.PNG)
+
 
 Code Link: https://github.com/spexican924/dataAnalytics5542/tree/master/Lab3/source
