@@ -12,6 +12,7 @@ The structure of the model looks like
 
 **Cross-Entropy:**
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP8/Documentation/cross%20entropy.png)
+
 As we can see the loss of the model decreases as we train our model more
 
 **Histograms:**
