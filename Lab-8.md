@@ -1,4 +1,11 @@
 **Write a TensorFlow program for the following Task. Implement SoftMax Classification for MNIST Dataset and report its accuracy. Show the tensor board for the task.Include the following in your wiki page**
+**DataSet**
+The database I used is the MUNIST database. The MUNIST database has commonly used a database for the training. The database contains handwritten digits
+The size of each image is 28*28 which is straightened to a one-dimensional array of size 784. One-hot the word I used while reading the data refers to a group of bits among which the legal combination of the values is only those with a single high (1) and Low (0) bits.
+
+Model:
+Then I applied the softmax linear regression model. The accuracy of the model on the testing dataset is about 91%.
+As I am feeding the data to get the cross-entropy and histogram graph through the Tensorboard 
 
 
 
