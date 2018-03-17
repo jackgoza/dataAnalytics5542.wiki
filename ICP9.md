@@ -22,5 +22,6 @@ Adamoptimizer:
 
 **2.Change the configuration of the CNN model. Use filter size 16,36 and 128. Report the results.3.Show the tensor board of the tasks.**
 We changer our filter size to 16,36,128. and we see quite an improvement in the accuracy of the both of our optimizer. We can see in the comparison chat how much there is an improvement in the accuracy
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP9/MNIST_CNN/Documentation/training_accuracy.png)
 
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP9/MNIST_CNN/Documentation/Comparision.PNG)
