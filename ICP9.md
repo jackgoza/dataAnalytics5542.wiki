@@ -6,7 +6,19 @@ Code: https://github.com/spexican924/dataAnalytics5542/tree/master/ICP9/MNIST_CN
 **1.Train CNN model using different optimizers and compare their results.**
 
 We tried our model with  Adam optimizer and AdaGrad optimizer. We observe that adaGrad optimizer with 0.01 learning rate works well and accuracy is much more as compared to another one
+With filter size 32,64,1024
+AdaGrad
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP9/MNIST_CNN/Documentation/CNN1ada.png)
+Adamoptimizer
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP9/MNIST_CNN/Documentation/CNN1adam.png)
 
+With a filter size of 16,36,128
+
+AdaGrad:
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP9/MNIST_CNN/Documentation/CNN2ada.png)
+
+Adamoptimizer:
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/ICP9/MNIST_CNN/Documentation/CNN2Adam.png)
 
 **2.Change the configuration of the CNN model. Use filter size 16,36 and 128. Report the results.3.Show the tensor board of the tasks.**
 We changer our filter size to 16,36,128. and we see quite an improvement in the accuracy of the both of our optimizer. We can see in the comparison chat how much there is an improvement in the accuracy
