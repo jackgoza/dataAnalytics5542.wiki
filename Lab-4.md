@@ -12,4 +12,7 @@ For this lab we utilized our project dataset v2 which featured an assortment of 
 
 **APPROACH**
 
-The approach for this lab required a two part strategy: 1) implement the algorithms requested upon the existing, valid MNIST standard data set, and 2) convert the project dataset into proper ubyte.gzip format for ingestion and inclusion in future runs. The second part was absolutely the hardest. 
+The approach for this lab required a two part strategy: 1) implement the algorithms requested upon the existing, valid MNIST standard data set, and 2) convert the project dataset into proper ubyte.gzip format for ingestion and inclusion in future runs. The second part was absolutely the hardest. Some progress was made using the excellent [JPG-PNG-to-MNIST](https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format) library, but ultimately data was collected and prepared by group for project and cross-utilized for this lab.
+
+**RESULTS**
+
