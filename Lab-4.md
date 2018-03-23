@@ -17,11 +17,20 @@ The approach for this lab required a two part strategy: 1) implement the algorit
 
 **RESULTS**
 
-Once the data was compiled into the required format, a softmax data model was trained using the provided code.
+Once the data was compiled into the required format, we built and tested a linear regression model on it. This code had to be run from command line due to pycharm permissions. We implemented cross validation in the linear regression code, which led to very high accuracy.
+
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab4/documentation/Screenshot%20from%202018-03-22%2019-45-56.png)
+
+Then, a softmax data model was trained using the provided code.
 
 ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab4/documentation/Screenshot%20from%202018-03-21%2020-34-13.png)
 
 We then ran tests against our created model and were able to achieve a 72% accuracy rate.
 
-https://github.com/spexican924/dataAnalytics5542/blob/master/Lab4/documentation/Screenshot%20from%202018-03-22%2019-52-56.png
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab4/documentation/Screenshot%20from%202018-03-22%2019-52-56.png)
 
+Finally, we used matplotlib to plot the cost and accuracy from training the linear regression model.
+
+![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab4/documentation/Screenshot%20from%202018-03-22%2019-45-08.png)
+
+Tensorboards for the lab can be found [here](https://github.com/spexican924/dataAnalytics5542/tree/master/Lab4/documentation)
