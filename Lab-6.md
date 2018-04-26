@@ -26,3 +26,7 @@ My team do not have the android phone and cable. So, we ask my a friend to borro
 
 When I tried to run the code, an error was constantly appearing on the mobile screen that was obstructing app to run on the mobile. You can see the error in the blow screenshot at the bottom. As device was borrowed could not find ample time to figure it out that time or later. So, no output available but the code is in repository.
  ![](https://github.com/spexican924/dataAnalytics5542/blob/master/Lab6/documentation/3-2.png)
+
+
+Code Link:
+https://github.com/spexican924/dataAnalytics5542/tree/master/Lab6/source
